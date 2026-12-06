@@ -257,7 +257,9 @@ footer{border-top:1px solid rgba(52,211,153,.12);background:rgba(3,12,8,.8);padd
   .shots{gap:12px}
 }
 </style>
-</head>
+<style id="home-screen-install-style">
+.install-top{padding:36px 0 30px;background:linear-gradient(135deg,#08281b,#04100a 65%);border-bottom:1px solid var(--line-strong)}.install-intro{display:flex;justify-content:space-between;align-items:center;gap:20px}.install-intro h1{font-size:clamp(27px,4vw,43px);line-height:1.15;margin:10px 0 12px;letter-spacing:-.025em}.install-intro p,.install-guide-head p{color:#a9c4b8;margin:0}.install-tag{border:1px solid var(--line-strong);border-radius:100px;padding:9px 14px;white-space:nowrap;font-size:12px;color:var(--em)}.install-choice{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}.install-device{display:flex;align-items:center;gap:16px;padding:21px;border:1px solid var(--line-strong);border-radius:20px;background:#0a2419;transition:background .2s,border-color .2s}.install-device:hover{background:#103523;border-color:var(--em)}.install-device>span:last-child{margin-left:auto;color:var(--em);font-size:22px}.install-symbol{display:grid;place-items:center;width:50px;height:50px;border-radius:15px;background:#34d39915;font-size:28px;flex-shrink:0}.install-device strong{display:block;font-size:17px}.install-device small{display:block;color:#a9c4b8;font-size:13px;margin-top:4px}.install-flow{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:22px 0 12px;font-size:13px;color:#b9d2c5}.install-flow span{display:flex;gap:8px;align-items:center}.install-flow b{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#34d39920;color:var(--em)}.install-flow i{font-style:normal;color:var(--em)}.install-note{font-size:12px;line-height:1.7;color:#93b0a1;max-width:900px;margin:12px 0 0}.install-guide{padding:48px 0;scroll-margin-top:84px;border-top:1px solid var(--line-strong);background:#06170f}.install-guide:target{background:#09251a}.install-guide-inner{max-width:1000px}.install-guide-head h2{font-size:clamp(25px,3.5vw,35px);line-height:1.2;margin:10px 0}.install-steps{list-style:none;padding:0;margin:25px 0;display:grid;grid-template-columns:1fr 1fr;gap:15px}.install-steps li{display:flex;gap:13px;align-items:flex-start;background:#0a2419;border:1px solid var(--line-strong);padding:19px;border-radius:18px}.install-step-number{display:grid;place-items:center;background:linear-gradient(135deg,#fbbf24,#34d399);color:#06180f;font-weight:850;width:30px;height:30px;border-radius:10px;flex-shrink:0}.install-steps strong{font-size:16px}.install-steps p{font-size:14px;line-height:1.65;color:#a9c4b8;margin:7px 0 0}.install-guide-actions{display:flex;gap:12px;flex-wrap:wrap}.install-device:focus-visible,.install-guide a:focus-visible{outline:3px solid var(--amber);outline-offset:4px}@media(max-width:640px){.install-intro{display:block}.install-tag{display:inline-block;margin-top:15px}.install-choice,.install-steps{grid-template-columns:1fr}.install-device{padding:17px}.install-top{padding-top:27px}.install-flow{gap:10px;font-size:12px}.install-flow i{display:none}.install-guide-actions .btn{width:100%}.install-steps li{padding:16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
 <body>
 
 <header class="nav" id="nav">
@@ -286,6 +288,18 @@ footer{border-top:1px solid rgba(52,211,153,.12);background:rgba(3,12,8,.8);padd
 </header>
 
 <main id="top">
+<section class="install-top" aria-labelledby="install-heading">
+<div class="wrap">
+<div class="install-intro"><div><span class="eyebrow">Telefonunda kullan</span><h1 id="install-heading">Mesai Shift’i <span class="grad">ana ekranına ekle</span></h1><p>Telefonunun türünü seç, kısa rehberi aç ve uygulamayı ana ekranına ekle.</p></div><span class="install-tag">Ücretsiz web uygulaması</span></div>
+<div class="install-choice">
+<a class="install-device" href="#android-kurulum"><span class="install-symbol" aria-hidden="true">🤖</span><span><strong>Android kullanıyorum</strong><small>Chrome ile ana ekrana ekle</small></span><span aria-hidden="true">→</span></a>
+<a class="install-device" href="#apple-kurulum"><span class="install-symbol" aria-hidden="true">🍎</span><span><strong>iPhone / iPad kullanıyorum</strong><small>Safari ile ana ekrana ekle</small></span><span aria-hidden="true">→</span></a>
+</div>
+<div class="install-flow" aria-label="Kurulum akışı"><span><b>1</b> Telefonunu seç</span><i aria-hidden="true">→</i><span><b>2</b> Rehberi oku</span><i aria-hidden="true">→</i><span><b>3</b> Uygulamayı aç ve ekle</span></div>
+<p class="install-note">Bu kurulum APK veya App Store indirmesi değildir. Banka/mağaza şifresi istenmez. Ana ekrana ekleme seçenekleri tarayıcı ve cihaz sürümüne göre değişebilir.</p>
+</div>
+</section>
+
 <section class="hero">
   <div class="wrap hero__grid">
     <div class="reveal">
@@ -579,6 +593,17 @@ footer{border-top:1px solid rgba(52,211,153,.12);background:rgba(3,12,8,.8);padd
     <small>Kurulum gerekmez · Çevrimdışı çalışır · Veriler cihazında · Tamamen yapay zeka ile geliştirildi</small>
   </div>
 </div>
+<section class="install-guide" id="android-kurulum" aria-labelledby="android-title">
+<div class="wrap install-guide-inner"><div class="install-guide-head"><span class="eyebrow">Android kurulum rehberi</span><h2 id="android-title">Chrome’dan ana ekranına ekle</h2><p>Önce bu adımları oku. Ardından alttaki düğmeyle Mesai Shift’i aç.</p></div>
+<ol class="install-steps"><li><span class="install-step-number">1</span><div><strong>Chrome’da uygulamayı aç</strong><p>“Android’de uygulamayı aç” düğmesine dokun. Instagram veya WhatsApp içinden açtıysan bağlantıyı Chrome tarayıcısında aç.</p></div></li><li><span class="install-step-number">2</span><div><strong>Sağ üstteki ⋮ menüsüne dokun</strong><p>Uygulama sayfasındayken Chrome’un üç noktalı menüsünü aç.</p></div></li><li><span class="install-step-number">3</span><div><strong>“Ana ekrana ekle” seçeneğini seç</strong><p>Cihazına göre “Uygulamayı yükle” veya “Yükle” de görünebilir. Sunulan seçeneği kullan.</p></div></li><li><span class="install-step-number">4</span><div><strong>“Ekle” / “Yükle” ile onayla</strong><p>Mesai Shift simgesi ana ekranına eklenir. Sonraki girişlerinde bu simgeye dokun.</p></div></li></ol>
+<div class="install-guide-actions"><a class="btn btn--primary" href="https://mesaishift-9asj.vercel.app" target="_blank" rel="noopener noreferrer">Android’de uygulamayı aç ↗</a><a class="btn btn--ghost" href="#apple-kurulum">iPhone kullanıyorum</a></div><p class="install-note">Düğme uygulamayı açar; ana ekrana ekleme onayını Chrome içinde sen verirsin. Seçenek yoksa Chrome’u güncelle veya uygulamayı normal tarayıcı sekmesinde kullan.</p></div>
+</section>
+<section class="install-guide" id="apple-kurulum" aria-labelledby="apple-title">
+<div class="wrap install-guide-inner"><div class="install-guide-head"><span class="eyebrow">iPhone / iPad kurulum rehberi</span><h2 id="apple-title">Safari’den ana ekranına ekle</h2><p>Önce bu adımları oku. Ardından alttaki düğmeyle Mesai Shift’i Safari’de aç.</p></div>
+<ol class="install-steps"><li><span class="install-step-number">1</span><div><strong>Safari’de uygulamayı aç</strong><p>“iPhone / iPad’de uygulamayı aç” düğmesine dokun. Başka bir tarayıcı açılırsa uygulama adresini Safari’ye kopyala.</p></div></li><li><span class="install-step-number">2</span><div><strong>Paylaş menüsünü aç</strong><p>Yukarı ok çıkan kare simgesine dokun. Safari sürümüne göre bu seçenek araç çubuğunda veya menü içinde olabilir.</p></div></li><li><span class="install-step-number">3</span><div><strong>“Ana Ekrana Ekle” seçeneğine dokun</strong><p>Paylaş menüsündeki seçenekleri aşağı kaydır. “Web Uygulaması Olarak Aç” seçeneği görünürse açık bırak.</p></div></li><li><span class="install-step-number">4</span><div><strong>“Ekle” ile onayla</strong><p>Adı Mesai Shift olarak bırak ve Ekle’ye dokun. Uygulamayı artık ana ekranındaki simgeden açabilirsin.</p></div></li></ol>
+<div class="install-guide-actions"><a class="btn btn--primary" href="https://mesaishift-9asj.vercel.app" target="_blank" rel="noopener noreferrer">iPhone / iPad’de uygulamayı aç ↗</a><a class="btn btn--ghost" href="#android-kurulum">Android kullanıyorum</a></div><p class="install-note">Bu işlem App Store’a yönlendirmez. Ana ekrana ekleme onayını Safari içinde sen verirsin; site bunu otomatik yapamaz.</p></div>
+</section>
+
 </main>
 
 <footer>
